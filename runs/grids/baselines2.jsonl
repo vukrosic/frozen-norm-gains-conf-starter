@@ -1,0 +1,4 @@
+{"tag": "bl_dyt_lr0.08", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "norm_type": "dyt", "d": 64, "lr": 0.08}}
+{"tag": "bl_dyt_d128_lr0.02", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "norm_type": "dyt", "d": 128, "lr": 0.02}}
+{"tag": "bl_dyt_d128_lr0.04", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "norm_type": "dyt", "d": 128, "lr": 0.04}}
+{"tag": "bl_dyt_d128_lr0.08", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "norm_type": "dyt", "d": 128, "lr": 0.08}}

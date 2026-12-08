@@ -1,0 +1,16 @@
+{"tag": "bl_dyt_lr0.005", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005, "norm_type": "dyt"}}
+{"tag": "bl_peri_lr0.005", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005, "peri": 1}}
+{"tag": "bl_peri_frozen_lr0.005", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005, "peri": 1, "norm_lr": 0.0}}
+{"tag": "bl_dyt_lr0.01", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "norm_type": "dyt"}}
+{"tag": "bl_peri_lr0.01", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "peri": 1}}
+{"tag": "bl_peri_frozen_lr0.01", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "peri": 1, "norm_lr": 0.0}}
+{"tag": "bl_dyt_lr0.02", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02, "norm_type": "dyt"}}
+{"tag": "bl_peri_lr0.02", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02, "peri": 1}}
+{"tag": "bl_peri_frozen_lr0.02", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02, "peri": 1, "norm_lr": 0.0}}
+{"tag": "bl_dyt_lr0.04", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04, "norm_type": "dyt"}}
+{"tag": "bl_peri_lr0.04", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04, "peri": 1}}
+{"tag": "bl_peri_frozen_lr0.04", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04, "peri": 1, "norm_lr": 0.0}}
+{"tag": "bl_normlr0.001_lr0.01", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "norm_lr": 0.001}}
+{"tag": "bl_normlr0.003_lr0.01", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "norm_lr": 0.003}}
+{"tag": "bl_normlr0.03_lr0.01", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "norm_lr": 0.03}}
+{"tag": "bl_normlr0.1_lr0.01", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "norm_lr": 0.1}}

@@ -1,0 +1,26 @@
+{"tag": "g3_d32_lr0.01_nl0.03", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 32, "lr": 0.01, "norm_lr": 0.03}}
+{"tag": "g3_d32_lr0.01_nl0.1", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 32, "lr": 0.01, "norm_lr": 0.1}}
+{"tag": "g3_d32_lr0.01_nl0.3", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 32, "lr": 0.01, "norm_lr": 0.3}}
+{"tag": "g3_d32_lr0.02_nl0.03", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 32, "lr": 0.02, "norm_lr": 0.03}}
+{"tag": "g3_d32_lr0.02_nl0.1", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 32, "lr": 0.02, "norm_lr": 0.1}}
+{"tag": "g3_d32_lr0.02_nl0.3", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 32, "lr": 0.02, "norm_lr": 0.3}}
+{"tag": "g3_d64_lr0.01_nl0.03", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 64, "lr": 0.01, "norm_lr": 0.03}}
+{"tag": "g3_d64_lr0.01_nl0.1", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 64, "lr": 0.01, "norm_lr": 0.1}}
+{"tag": "g3_d64_lr0.01_nl0.3", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 64, "lr": 0.01, "norm_lr": 0.3}}
+{"tag": "g3_d64_lr0.02_nl0.03", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 64, "lr": 0.02, "norm_lr": 0.03}}
+{"tag": "g3_d64_lr0.02_nl0.1", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 64, "lr": 0.02, "norm_lr": 0.1}}
+{"tag": "g3_d64_lr0.02_nl0.3", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 64, "lr": 0.02, "norm_lr": 0.3}}
+{"tag": "g3_d128_lr0.01_nl0.03", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 128, "lr": 0.01, "norm_lr": 0.03}}
+{"tag": "g3_d128_lr0.01_nl0.1", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 128, "lr": 0.01, "norm_lr": 0.1}}
+{"tag": "g3_d128_lr0.01_nl0.3", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 128, "lr": 0.01, "norm_lr": 0.3}}
+{"tag": "g3_d128_lr0.02_nl0.03", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 128, "lr": 0.02, "norm_lr": 0.03}}
+{"tag": "g3_d128_lr0.02_nl0.1", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 128, "lr": 0.02, "norm_lr": 0.1}}
+{"tag": "g3_d128_lr0.02_nl0.3", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 128, "lr": 0.02, "norm_lr": 0.3}}
+{"tag": "g3_d192_lr0.01_nl0.03", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 192, "lr": 0.01, "norm_lr": 0.03}}
+{"tag": "g3_d192_lr0.01_nl0.1", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 192, "lr": 0.01, "norm_lr": 0.1}}
+{"tag": "g3_d192_lr0.01_nl0.3", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 192, "lr": 0.01, "norm_lr": 0.3}}
+{"tag": "g3_d192_lr0.02_nl0.03", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 192, "lr": 0.02, "norm_lr": 0.03}}
+{"tag": "g3_d192_lr0.02_nl0.1", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 192, "lr": 0.02, "norm_lr": 0.1}}
+{"tag": "g3_d192_lr0.02_nl0.3", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 192, "lr": 0.02, "norm_lr": 0.3}}
+{"tag": "g3_d64_finalonly_lr0.01", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 64, "lr": 0.01, "norm_lr": 0.0, "qk_gain_lr": 0.0, "final_gain_lr": 0.1}}
+{"tag": "g3_d64_finalonly_lr0.02", "args": {"layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "d": 64, "lr": 0.02, "norm_lr": 0.0, "qk_gain_lr": 0.0, "final_gain_lr": 0.1}}

@@ -1,0 +1,40 @@
+{"tag": "g2b_d32_h4_finalfrozen_lr0.005", "args": {"d": 32, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005, "final_gain_lr": 0.0}}
+{"tag": "g2b_d32_h4_finalfrozen_lr0.01", "args": {"d": 32, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "final_gain_lr": 0.0}}
+{"tag": "g2b_d32_h4_finalfrozen_lr0.02", "args": {"d": 32, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02, "final_gain_lr": 0.0}}
+{"tag": "g2b_d32_h4_finalfrozen_lr0.04", "args": {"d": 32, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04, "final_gain_lr": 0.0}}
+{"tag": "g2b_d32_h4_blockfrozen_lr0.005", "args": {"d": 32, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005, "norm_lr": 0.0, "qk_gain_lr": 0.005, "final_gain_lr": 0.005}}
+{"tag": "g2b_d32_h4_blockfrozen_lr0.01", "args": {"d": 32, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "norm_lr": 0.0, "qk_gain_lr": 0.01, "final_gain_lr": 0.01}}
+{"tag": "g2b_d32_h4_blockfrozen_lr0.02", "args": {"d": 32, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02, "norm_lr": 0.0, "qk_gain_lr": 0.02, "final_gain_lr": 0.02}}
+{"tag": "g2b_d32_h4_blockfrozen_lr0.04", "args": {"d": 32, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04, "norm_lr": 0.0, "qk_gain_lr": 0.04, "final_gain_lr": 0.04}}
+{"tag": "g2b_d64_h4_finalfrozen_lr0.005", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005, "final_gain_lr": 0.0}}
+{"tag": "g2b_d64_h4_finalfrozen_lr0.01", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "final_gain_lr": 0.0}}
+{"tag": "g2b_d64_h4_finalfrozen_lr0.02", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02, "final_gain_lr": 0.0}}
+{"tag": "g2b_d64_h4_finalfrozen_lr0.04", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04, "final_gain_lr": 0.0}}
+{"tag": "g2b_d64_h4_blockfrozen_lr0.005", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005, "norm_lr": 0.0, "qk_gain_lr": 0.005, "final_gain_lr": 0.005}}
+{"tag": "g2b_d64_h4_blockfrozen_lr0.01", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "norm_lr": 0.0, "qk_gain_lr": 0.01, "final_gain_lr": 0.01}}
+{"tag": "g2b_d64_h4_blockfrozen_lr0.02", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02, "norm_lr": 0.0, "qk_gain_lr": 0.02, "final_gain_lr": 0.02}}
+{"tag": "g2b_d64_h4_blockfrozen_lr0.04", "args": {"d": 64, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04, "norm_lr": 0.0, "qk_gain_lr": 0.04, "final_gain_lr": 0.04}}
+{"tag": "g2b_d96_h4_frozen_lr0.005", "args": {"d": 96, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005, "norm_lr": 0.0}}
+{"tag": "g2b_d96_h4_frozen_lr0.01", "args": {"d": 96, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "norm_lr": 0.0}}
+{"tag": "g2b_d96_h4_frozen_lr0.02", "args": {"d": 96, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02, "norm_lr": 0.0}}
+{"tag": "g2b_d96_h4_frozen_lr0.04", "args": {"d": 96, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04, "norm_lr": 0.0}}
+{"tag": "g2b_d96_h4_trained_lr0.005", "args": {"d": 96, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005}}
+{"tag": "g2b_d96_h4_trained_lr0.01", "args": {"d": 96, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01}}
+{"tag": "g2b_d96_h4_trained_lr0.02", "args": {"d": 96, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02}}
+{"tag": "g2b_d96_h4_trained_lr0.04", "args": {"d": 96, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04}}
+{"tag": "g2b_d192_h4_frozen_lr0.005", "args": {"d": 192, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005, "norm_lr": 0.0}}
+{"tag": "g2b_d192_h4_frozen_lr0.01", "args": {"d": 192, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "norm_lr": 0.0}}
+{"tag": "g2b_d192_h4_frozen_lr0.02", "args": {"d": 192, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02, "norm_lr": 0.0}}
+{"tag": "g2b_d192_h4_frozen_lr0.04", "args": {"d": 192, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04, "norm_lr": 0.0}}
+{"tag": "g2b_d192_h4_trained_lr0.005", "args": {"d": 192, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005}}
+{"tag": "g2b_d192_h4_trained_lr0.01", "args": {"d": 192, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01}}
+{"tag": "g2b_d192_h4_trained_lr0.02", "args": {"d": 192, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02}}
+{"tag": "g2b_d192_h4_trained_lr0.04", "args": {"d": 192, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04}}
+{"tag": "g2b_d256_h4_frozen_lr0.005", "args": {"d": 256, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005, "norm_lr": 0.0}}
+{"tag": "g2b_d256_h4_frozen_lr0.01", "args": {"d": 256, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01, "norm_lr": 0.0}}
+{"tag": "g2b_d256_h4_frozen_lr0.02", "args": {"d": 256, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02, "norm_lr": 0.0}}
+{"tag": "g2b_d256_h4_frozen_lr0.04", "args": {"d": 256, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04, "norm_lr": 0.0}}
+{"tag": "g2b_d256_h4_trained_lr0.005", "args": {"d": 256, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.005}}
+{"tag": "g2b_d256_h4_trained_lr0.01", "args": {"d": 256, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.01}}
+{"tag": "g2b_d256_h4_trained_lr0.02", "args": {"d": 256, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.02}}
+{"tag": "g2b_d256_h4_trained_lr0.04", "args": {"d": 256, "layers": 4, "heads": 4, "seq": 64, "batch": 8, "steps": 200, "eval_tokens": 16384, "data": "fineweb_v1024", "lr": 0.04}}

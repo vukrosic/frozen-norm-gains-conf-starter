@@ -1,0 +1,16 @@
+{
+ "knob": "norm_lr",
+ "value": "norm_lr",
+ "label": "norm-gain learning rate",
+ "baseline": "value is None",
+ "baseline_label": "trained norm gains",
+ "rows": [
+  "runs/index_rows.jsonl",
+  "runs/new.jsonl"
+ ],
+ "fix": {},
+ "family_free": [],
+ "controls": [],
+ "min_values": 4,
+ "values": []
+}
